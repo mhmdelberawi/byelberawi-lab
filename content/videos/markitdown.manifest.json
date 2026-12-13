@@ -1,7 +1,7 @@
 {
   "slug": "markitdown",
   "repo": "microsoft/markitdown",
-  "duration": 39.599999999999994,
+  "duration": 39.72,
   "voice": "Sattar - Warm Egyptian explainer",
   "voiceId": "Y65Dz2XsznJl6gZHkXPi",
   "model": "eleven_v4",
@@ -63,8 +63,8 @@
     },
     {
       "start": 34.44,
-      "end": 38.8,
-      "ar": "أنا محمد البيراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "end": 38.92,
+      "ar": "أنا محمد البراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
       "en": "I’m Mohammed Elberawi. I explore technology to make your work simpler."
     }
   ]

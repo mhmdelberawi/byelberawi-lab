@@ -12,3 +12,12 @@
 The public cloud persistence integration is **not configured**. An authenticated Supabase connection is required before enabling it. Public preview contact therefore opens WhatsApp directly and explicitly explains this limitation. The local SQLite backend is functional. No social publishing, ad campaign or subscription purchase is included in this verification.
 
 Published repository: https://github.com/mhmdelberawi/byelberawi-lab on `codex/byelberawi-lab`. Portfolio: https://byelberawi-lab.vercel.app. Vercel project `byelberawi-lab`, team `mohamed-elberawi`. Connector project creation returned 403; an already-authenticated Vercel CLI deployed successfully to the same team. The project URL was checked without authentication and `/api/config` correctly returned `persistent:false`. The portfolio is publicly deployed; social posts have not been published.
+
+## User-directed brand revision and about page
+
+- Added `/about` in Arabic and English with the user's services, audience, approach, explicit demo context and WhatsApp draft links. No experience length, client work, certification or testimonials were invented.
+- Applied user-selected black/orange/cream and the supplied Najwa Arabic Regular webfont. Browser confirmed the loaded font and computed black background/cream text.
+- Browser reviewed about-page Arabic and English at 390px and a wide 1440px viewport. At 390px, observed content width was 375px with no horizontal overflow.
+- Rendered 24 original artwork frames with browser Arabic shaping, including 18 video scenes, one post and five carousel slides. Najwa has no legacy presentation-form glyph mapping, so browser shaping was used instead of the earlier Pillow text renderer.
+- Corrected the Arabic surname to **البراوي** in the site and transcripts. Generated one shared corrected outro, transcribed it for actual timing and reused it in all three narrations. Original audio was kept locally; no voice cloning or portrait animation was used.
+- Font binaries are not in Git or downloadable packages; a local licensed font resource is supplied separately during deployment for website use.

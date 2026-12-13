@@ -1,7 +1,7 @@
 {
   "slug": "n8n",
   "repo": "n8n-io/n8n",
-  "duration": 42.48,
+  "duration": 42.68,
   "voice": "Sattar - Warm Egyptian explainer",
   "voiceId": "Y65Dz2XsznJl6gZHkXPi",
   "model": "eleven_v4",
@@ -75,8 +75,8 @@
     },
     {
       "start": 37.4,
-      "end": 41.68,
-      "ar": "أنا محمد البيراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "end": 41.88,
+      "ar": "أنا محمد البراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
       "en": "I’m Mohammed Elberawi. I explore technology to make your work simpler."
     }
   ]

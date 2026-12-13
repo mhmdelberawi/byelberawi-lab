@@ -1,7 +1,7 @@
 {
   "slug": "playwright",
   "repo": "microsoft/playwright",
-  "duration": 39.36,
+  "duration": 39.68,
   "voice": "Sattar - Warm Egyptian explainer",
   "voiceId": "Y65Dz2XsznJl6gZHkXPi",
   "model": "eleven_v4",
@@ -75,8 +75,8 @@
     },
     {
       "start": 34.4,
-      "end": 38.56,
-      "ar": "أنا محمد البيراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "end": 38.88,
+      "ar": "أنا محمد البراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
       "en": "I’m Mohammed Elberawi. I explore technology to make your work simpler."
     }
   ]

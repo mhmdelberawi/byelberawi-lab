@@ -39,7 +39,7 @@ answer.
 The repository link is in the description.
 
 9
-00:00:34,440 --> 00:00:38,800
+00:00:34,440 --> 00:00:38,920
 I’m Mohammed Elberawi. I explore technology
 to make your work simpler.
 

@@ -2,7 +2,7 @@
 
 Original educational tools, content and demonstration projects by **Mohammed Elberawi**.
 
-[Live portfolio](https://byelberawi-lab.vercel.app) · [Three videos](https://byelberawi-lab.vercel.app/videos.html) · [Post/carousel layouts](https://byelberawi-lab.vercel.app/layouts.html)
+[About Mohammed](https://byelberawi-lab.vercel.app/about) · [Live portfolio](https://byelberawi-lab.vercel.app) · [Three videos](https://byelberawi-lab.vercel.app/videos.html) · [Post/carousel layouts](https://byelberawi-lab.vercel.app/layouts.html)
 
 **بساعدك ترتّب الطريق من أول زيارة لحد متابعة العميل.** مواقع، حملات، وأتمتة تبدأ بسؤال واضح وتجربة قابلة للقياس.
 
@@ -62,7 +62,7 @@ See [source and originality notes](docs/references-and-originality.md) and [the 
 
 Three original portrait MP4 explainers are in `public/media/`, with separate English SRT files. Open `/videos.html` to preview/download them. Narration is generated Egyptian Arabic using an existing ElevenLabs voice, not the owner's voice. English subtitles use measured word timestamps grouped by spoken sentence. The diagrams are original illustrations, not recordings of third-party software. Visual sampling and stream checks were performed; a listening review of pronunciation remains outstanding.
 
-One post and five carousel slide PNGs are in `public/layouts/`, with a downloadable ZIP. The warm visual direction is a **review proposal**, not a user-approved final identity. Edit `content/templates.json` and run `py scripts/render-layouts.py` to export new variants.
+One post and five carousel slide PNGs are in `public/layouts/`, with a downloadable ZIP. The selected palette is black/orange/cream and the supplied typeface is Najwa Arabic. Individual layouts remain reviewable. Edit `content/templates.json`, render with `node scripts/render-brand-artwork.mjs`, then package with `py scripts/render-layouts.py`. See [brand and font notes](docs/brand-design.md). Font binaries are excluded from Git and downloadable packs; website builds need the licensed local WOFF2 resource.
 
 Editable scripts, translations, timing and manifests are in `content/videos/`. Re-rendering requires the existing narration files in `artifacts/videos/`, Python packages from `scripts/requirements-media.txt` and FFmpeg. The render script makes no generation API calls and does not purchase services. Narration originals are local artifacts, not included in the Git repository.
 

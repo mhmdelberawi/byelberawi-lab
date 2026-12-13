@@ -2,3 +2,5 @@ Pillow>=10.0
 arabic-reshaper>=3.0
 python-bidi>=0.4
 PyYAML>=6.0
+fonttools>=4.0
+brotli>=1.0

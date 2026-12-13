@@ -13,8 +13,10 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'artifacts/videos'; OUT.mkdir(parents=True,exist_ok=True)
 FF=Path(os.environ.get('FFMPEG',str(Path.home()/'.codex/skills/arabic-voiceover-auto/bin/ffmpeg.exe')))
 W,H=1080,1920
-PAPER='#f6f3ec'; GREEN='#263c35'; ACCENT='#96442f'; MUTED='#607167'; LINE='#d6dccf'; WHITE='#fffdf8'
-def font(size,bold=False): return ImageFont.truetype('C:/Windows/Fonts/'+('arialbd.ttf' if bold else 'arial.ttf'),size)
+TOKENS=json.loads((ROOT/'content/brand-tokens.json').read_text(encoding='utf-8'))
+COLORS=TOKENS['colors']
+PAPER=COLORS['background']; GREEN=COLORS['text']; ACCENT=COLORS['accent']; MUTED=COLORS['muted']; LINE=COLORS['border']; WHITE=COLORS['text']
+def font(size,bold=False): return ImageFont.truetype(str(ROOT/TOKENS['typography']['bold' if bold else 'regular']),size)
 def shape(text): return get_display(arabic_reshaper.reshape(text))
 def draw_text(draw,text,xy,size=44,fill=GREEN,rtl=True,bold=False,anchor=None):
     draw.text(xy,shape(text) if rtl else text,font=font(size,bold),fill=fill,anchor=anchor or ('ra' if rtl else 'la'))
@@ -31,22 +33,23 @@ def stamp(value,ass=False):
     centis=round(value*100); h=centis//360000; m=centis//6000%60; s=centis//100%60; c=centis%100
     return f'{h}:{m:02}:{s:02}.{c:02}' if ass else f'{h:02}:{m:02}:{s:02},{c*10:03}'
 def artwork(item,scene,index):
-    dark=index in (0,5); bg=GREEN if dark else PAPER; fg=WHITE if dark else GREEN; muted='#c8d7c9' if dark else MUTED
+    dark=index in (0,5); bg=PAPER; fg=WHITE; muted=MUTED
     image=Image.new('RGB',(W,H),bg); d=ImageDraw.Draw(image)
-    d.line((72,161,1008,161),fill='#5d7466' if dark else LINE,width=2)
+    d.line((72,161,1008,161),fill=LINE,width=2)
     draw_text(d,'byelberawi',(76,78),43,fg,False,True)
     draw_text(d,f'{index+1:02} / 06',(1008,90),25,muted,False,anchor='ra')
     draw_text(d,scene['kicker'],(1008,236),32,muted)
     y=338
     for line in scene['title']:
         latin=bool(re.match(r'^[A-Za-z0-9]+$',line)); size=105 if len(line)<15 else 88
-        draw_text(d,line,(1008,y),size,fg,not latin,True,'ra'); y+=140
-    d.rounded_rectangle((76,700,1004,1170),radius=26,fill=WHITE if not dark else '#344f43',outline=LINE if not dark else '#5b7365',width=2)
+        while d.textlength(shape(line) if not latin else line,font=font(size,True))>936:size-=1
+        draw_text(d,line,(1008,y),size,ACCENT if index in (0,2,5) else fg,not latin,True,'ra'); y+=140
+    d.rounded_rectangle((76,700,1004,1170),radius=26,fill=COLORS['surface'],outline=LINE,width=2)
     draw_text(d,'شرح توضيحي',(954,738),27,MUTED if not dark else muted)
     # Three original workflow panels, diagram mirrors Arabic reading order.
     for j,label in enumerate(scene['diagram']):
         x=739-j*296
-        d.rounded_rectangle((x,864,x+218,1016),radius=16,fill=PAPER if not dark else GREEN,outline=ACCENT if j==1 else LINE,width=3 if j==1 else 1)
+        d.rounded_rectangle((x,864,x+218,1016),radius=16,fill=PAPER,outline=ACCENT if j==1 else LINE,width=3 if j==1 else 1)
         display=shape(label); size=34
         while d.textlength(display,font=font(size,True))>193:size-=1
         d.text((x+109,925),display,font=font(size,True),fill=GREEN if not dark else WHITE,anchor='mm')
@@ -58,7 +61,7 @@ def artwork(item,scene,index):
     while d.textlength(shape(note),font=font(size))>920:size-=1
     draw_text(d,note,(1008,1230),size,fg)
     # Reserved 1380–1690 for English subtitles. No lower platform UI overlap.
-    d.line((76,1740,1004,1740),fill='#5d7466' if dark else LINE,width=2)
+    d.line((76,1740,1004,1740),fill=LINE,width=2)
     draw_text(d,item['repo'],(76,1775),30,fg,False,True)
     draw_text(d,'GitHub / useful repos',(76,1820),24,muted,False)
     draw_text(d,'Mohammed Elberawi',(1004,1820),26,muted,False,anchor='ra')
@@ -71,9 +74,12 @@ def render(item,stills_only=False):
     for sentence,en in zip(sentences,item['english']):sentence['en']=en
     final_end=max(source['words'][-1]['end'],sentences[-1]['end'])+0.8
     folder=OUT/slug;folder.mkdir(exist_ok=True)
-    for i,s in enumerate(item['scenes']):artwork(item,s,i).save(folder/f'scene-{i}.png')
+    for i,s in enumerate(item['scenes']):
+        if TOKENS['typography']['arabic']=='Najwa Arabic':
+            if not (folder/f'scene-{i}.png').exists():raise RuntimeError('Run node scripts/render-brand-artwork.mjs first for connected Arabic shaping.')
+        else:artwork(item,s,i).save(folder/f'scene-{i}.png')
     if stills_only:return
-    ass='[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\nFormat: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\nStyle: English,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00202E28,&H00202E28,0,0,0,0,100,100,0,0,3,16,0,2,105,105,245,1\n\n[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n'
+    ass='[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\nFormat: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\nStyle: English,Arial,40,&H00D5E9F5,&H00D5E9F5,&H00101010,&H00101010,0,0,0,0,100,100,0,0,3,16,0,2,105,105,245,1\n\n[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n'
     srt=''
     for i,s in enumerate(sentences):
         lines=textwrap.wrap(s['en'],width=43); text='\\N'.join(lines)

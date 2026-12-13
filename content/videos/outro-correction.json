@@ -1,0 +1,23 @@
+{
+  "sharedOutro": true,
+  "generationId": "vJwTtVtKx8lNQXCI4V5x",
+  "nodeId": "egXZX6N2ch5Py6qJrLnm",
+  "sessionId": "Hw9sBzJVtQWyYNq1nh6n",
+  "edits": {
+    "markitdown": {
+      "cutAtMeasuredSeconds": 34.44,
+      "correctedOutro": "أنا محمد البراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "sourceAudioKeptLocally": true
+    },
+    "playwright": {
+      "cutAtMeasuredSeconds": 34.4,
+      "correctedOutro": "أنا محمد البراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "sourceAudioKeptLocally": true
+    },
+    "n8n": {
+      "cutAtMeasuredSeconds": 37.4,
+      "correctedOutro": "أنا محمد البراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "sourceAudioKeptLocally": true
+    }
+  }
+}

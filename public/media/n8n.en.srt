@@ -49,7 +49,7 @@ journey.
 The project link is in the description.
 
 11
-00:00:37,400 --> 00:00:41,680
+00:00:37,400 --> 00:00:41,880
 I’m Mohammed Elberawi. I explore technology
 to make your work simpler.
 

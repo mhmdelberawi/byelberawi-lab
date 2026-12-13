@@ -10,3 +10,6 @@ artifacts/
 .taste-skill/
 __pycache__/
 *.pyc
+public/fonts/*.woff2
+public/fonts/*.otf
+public/fonts/*.ttf

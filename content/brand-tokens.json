@@ -1,0 +1,8 @@
+{
+ "version":"2026-12-13-black-orange-cream",
+ "status":"User-selected palette and supplied Najwa Arabic font; layouts remain reviewable",
+ "colors":{"background":"#101010","surface":"#1b1916","border":"#453a30","text":"#f5e9d5","muted":"#c8bba7","accent":"#ff7a29"},
+ "typography":{"arabic":"Najwa Arabic","latin":"Arial","regular":"artifacts/fonts/najwa/Najwa_Arabic_Regular.ttf","bold":"artifacts/fonts/najwa/Najwa_Arabic_Regular.ttf","web":"artifacts/fonts/najwa/Najwa_Arabic_Regular.woff2","weight":400},
+ "voice":"Confident, warm, approachable Egyptian Arabic",
+ "ownerPortraitInAdvertising":false
+}

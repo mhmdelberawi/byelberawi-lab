@@ -45,7 +45,7 @@ after changes.
 The repository link is in the description.
 
 11
-00:00:34,400 --> 00:00:38,560
+00:00:34,400 --> 00:00:38,880
 I’m Mohammed Elberawi. I explore technology
 to make your work simpler.
 
