@@ -2,6 +2,8 @@
 
 Original educational tools, content and demonstration projects by **Mohammed Elberawi**.
 
+[Live portfolio](https://byelberawi-lab.vercel.app) · [Three videos](https://byelberawi-lab.vercel.app/videos.html) · [Post/carousel layouts](https://byelberawi-lab.vercel.app/layouts.html)
+
 **بساعدك ترتّب الطريق من أول زيارة لحد متابعة العميل.** مواقع، حملات، وأتمتة تبدأ بسؤال واضح وتجربة قابلة للقياس.
 
 ## What is included / الموجود
@@ -59,6 +61,8 @@ See [source and originality notes](docs/references-and-originality.md) and [the 
 ## Video assets
 
 Three original portrait MP4 explainers are in `public/media/`, with separate English SRT files. Open `/videos.html` to preview/download them. Narration is generated Egyptian Arabic using an existing ElevenLabs voice, not the owner's voice. English subtitles use measured word timestamps grouped by spoken sentence. The diagrams are original illustrations, not recordings of third-party software. Visual sampling and stream checks were performed; a listening review of pronunciation remains outstanding.
+
+One post and five carousel slide PNGs are in `public/layouts/`, with a downloadable ZIP. The warm visual direction is a **review proposal**, not a user-approved final identity. Edit `content/templates.json` and run `py scripts/render-layouts.py` to export new variants.
 
 Editable scripts, translations, timing and manifests are in `content/videos/`. Re-rendering requires the existing narration files in `artifacts/videos/`, Python packages from `scripts/requirements-media.txt` and FFmpeg. The render script makes no generation API calls and does not purchase services. Narration originals are local artifacts, not included in the Git repository.
 
