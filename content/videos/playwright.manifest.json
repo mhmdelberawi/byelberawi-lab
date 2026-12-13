@@ -1,0 +1,83 @@
+{
+  "slug": "playwright",
+  "repo": "microsoft/playwright",
+  "duration": 39.36,
+  "voice": "Sattar - Warm Egyptian explainer",
+  "voiceId": "Y65Dz2XsznJl6gZHkXPi",
+  "model": "eleven_v4",
+  "flowId": "MUgg5Vuzxfx7hBLEHrCl",
+  "captionTiming": "eleven_scribe_v1 actual word timestamps grouped by spoken sentence",
+  "visuals": "original workflow illustrations; not recordings of third-party software",
+  "portraitUsed": false,
+  "audio": "artifacts/videos/playwright.mp3",
+  "video": "artifacts/videos/playwright.mp4",
+  "englishSubtitles": "artifacts/videos/playwright.en.srt",
+  "sentences": [
+    {
+      "start": 0,
+      "end": 1.44,
+      "ar": "الزرار ظاهر في الموقع.",
+      "en": "The button is visible on your website."
+    },
+    {
+      "start": 1.68,
+      "end": 3.92,
+      "ar": "بس إنت متأكد إنه شغّال؟",
+      "en": "But are you sure it works?"
+    },
+    {
+      "start": 4.04,
+      "end": 6.16,
+      "ar": "شكل الصفحة لوحده مش اختبار.",
+      "en": "A page’s appearance alone is not a test."
+    },
+    {
+      "start": 6.36,
+      "end": 11.2,
+      "ar": "مشروع بلاي رايت من مايكروسوفت بيخلّيك تختبر خطوات في المتصفح بشكل آلي.",
+      "en": "Microsoft’s Playwright lets you automate steps in a browser."
+    },
+    {
+      "start": 11.28,
+      "end": 16.4,
+      "ar": "زي إنك تفتح صفحة خدمة، تملى نموذج، وتتحقق إن النتيجة المتوقعة ظهرت.",
+      "en": "Open a service page, fill in a form, then check the expected result."
+    },
+    {
+      "start": 16.52,
+      "end": 20.32,
+      "ar": "وجرّب الحالة الصعبة كمان: بيانات ناقصة، أو حفظ فشل.",
+      "en": "Test difficult cases too: missing details or a failed save."
+    },
+    {
+      "start": 20.4,
+      "end": 25.36,
+      "ar": "بس خد بالك، رسالة نجاح على الشاشة لوحدها مش دليل إن الطلب اتحفظ فعلًا.",
+      "en": "A success message alone does not prove the enquiry was actually saved."
+    },
+    {
+      "start": 25.4,
+      "end": 28.56,
+      "ar": "الاختبار لازم يراجع النتيجة المطلوبة في النظام.",
+      "en": "The test must verify the required outcome in the system."
+    },
+    {
+      "start": 28.64,
+      "end": 32.72,
+      "ar": "ابدأ برحلة واحدة مهمة عندك، وخليها تتختبر بعد التعديلات.",
+      "en": "Start with one important journey. Test it after changes."
+    },
+    {
+      "start": 32.88,
+      "end": 34.32,
+      "ar": "رابط المستودع في الوصف.",
+      "en": "The repository link is in the description."
+    },
+    {
+      "start": 34.4,
+      "end": 38.56,
+      "ar": "أنا محمد البيراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "en": "I’m Mohammed Elberawi. I explore technology to make your work simpler."
+    }
+  ]
+}

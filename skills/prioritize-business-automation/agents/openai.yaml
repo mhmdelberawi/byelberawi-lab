@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prioritize Business Automation"
+  short_description: "Choose a suitable first business automation trial"
+  default_prompt: "Use $prioritize-business-automation to assess this recurring task and propose a bounded automation trial."

@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/*.sqlite*
+data/*.json
+dist/
+.vercel/
+artifacts/
+.taste-skill/
+__pycache__/
+*.pyc

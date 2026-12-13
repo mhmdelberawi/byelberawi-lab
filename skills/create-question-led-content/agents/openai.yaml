@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Question Led Content"
+  short_description: "Write useful original question-led Egyptian content"
+  default_prompt: "Use $create-question-led-content to turn this audience question into an original Egyptian Arabic answer and choose a suitable content format."

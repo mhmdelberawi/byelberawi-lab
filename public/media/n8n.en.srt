@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:01,440
+A client filled in the form.
+
+2
+00:00:01,520 --> 00:00:02,720
+Where did the enquiry go?
+
+3
+00:00:02,800 --> 00:00:06,400
+If you still search through messages, let’s
+organise the journey.
+
+4
+00:00:06,480 --> 00:00:15,120
+n8n connects work steps: a new enquiry,
+data checks, storage, then a follow-up
+notification.
+
+5
+00:00:15,200 --> 00:00:18,960
+This is an illustration. Test the
+integrations and permissions in your
+system.
+
+6
+00:00:19,000 --> 00:00:21,280
+Automation does not mean switching it on
+and forgetting it.
+
+7
+00:00:21,320 --> 00:00:25,600
+Know when a step fails and how to retry
+without duplicating the enquiry.
+
+8
+00:00:25,680 --> 00:00:32,800
+Code on GitHub is not unrestricted use.
+Hosting and connected services may cost
+money.
+
+9
+00:00:32,880 --> 00:00:35,760
+Start with a test enquiry. Check the whole
+journey.
+
+10
+00:00:35,920 --> 00:00:37,360
+The project link is in the description.
+
+11
+00:00:37,400 --> 00:00:41,680
+I’m Mohammed Elberawi. I explore technology
+to make your work simpler.
+

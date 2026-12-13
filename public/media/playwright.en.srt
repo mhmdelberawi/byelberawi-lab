@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:01,440
+The button is visible on your website.
+
+2
+00:00:01,680 --> 00:00:03,920
+But are you sure it works?
+
+3
+00:00:04,040 --> 00:00:06,160
+A page’s appearance alone is not a test.
+
+4
+00:00:06,360 --> 00:00:11,200
+Microsoft’s Playwright lets you automate
+steps in a browser.
+
+5
+00:00:11,280 --> 00:00:16,400
+Open a service page, fill in a form, then
+check the expected result.
+
+6
+00:00:16,520 --> 00:00:20,320
+Test difficult cases too: missing details
+or a failed save.
+
+7
+00:00:20,400 --> 00:00:25,360
+A success message alone does not prove the
+enquiry was actually saved.
+
+8
+00:00:25,400 --> 00:00:28,560
+The test must verify the required outcome
+in the system.
+
+9
+00:00:28,640 --> 00:00:32,720
+Start with one important journey. Test it
+after changes.
+
+10
+00:00:32,880 --> 00:00:34,320
+The repository link is in the description.
+
+11
+00:00:34,400 --> 00:00:38,560
+I’m Mohammed Elberawi. I explore technology
+to make your work simpler.
+

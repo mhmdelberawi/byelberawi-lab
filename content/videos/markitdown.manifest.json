@@ -1,0 +1,71 @@
+{
+  "slug": "markitdown",
+  "repo": "microsoft/markitdown",
+  "duration": 39.599999999999994,
+  "voice": "Sattar - Warm Egyptian explainer",
+  "voiceId": "Y65Dz2XsznJl6gZHkXPi",
+  "model": "eleven_v4",
+  "flowId": "MUgg5Vuzxfx7hBLEHrCl",
+  "captionTiming": "eleven_scribe_v1 actual word timestamps grouped by spoken sentence",
+  "visuals": "original workflow illustrations; not recordings of third-party software",
+  "portraitUsed": false,
+  "audio": "artifacts/videos/markitdown.mp3",
+  "video": "artifacts/videos/markitdown.mp4",
+  "englishSubtitles": "artifacts/videos/markitdown.en.srt",
+  "sentences": [
+    {
+      "start": 0,
+      "end": 3.12,
+      "ar": "ليه الذكاء الاصطناعي ساعات مش بيفهم ملفاتك؟",
+      "en": "Why does AI sometimes struggle with your files?"
+    },
+    {
+      "start": 3.24,
+      "end": 6.64,
+      "ar": "قبل ما تغيّر الموديل، بص على شكل الملف اللي بتبعته.",
+      "en": "Before switching models, check the format you send."
+    },
+    {
+      "start": 6.72,
+      "end": 9.76,
+      "ar": "مايكروسوفت عندها مشروع اسمه مارك إت داون.",
+      "en": "Microsoft has a project called MarkItDown."
+    },
+    {
+      "start": 9.84,
+      "end": 18.32,
+      "ar": "بيحوّل أنواع من المستندات لمارك داون، يعني نص منظم بعناوين وجداول، تقدر تستخدمه في تجهيز المحتوى للذكاء الاصطناعي.",
+      "en": "It converts document types to Markdown: structured text with headings and tables that can prepare content for AI."
+    },
+    {
+      "start": 18.4,
+      "end": 23.36,
+      "ar": "بس التحويل مش ضمان إن كل تنسيق هيتحفظ، ولا إن الإجابة هتبقى صح.",
+      "en": "Conversion does not guarantee perfect formatting or a correct AI answer."
+    },
+    {
+      "start": 23.44,
+      "end": 28.48,
+      "ar": "جرّب بملف صغير، وراجع الناتج على الأصل، خصوصا الأرقام والجداول.",
+      "en": "Try a small file. Compare the output with the original, especially numbers and tables."
+    },
+    {
+      "start": 28.56,
+      "end": 32.32,
+      "ar": "الخلاصة: نظّم المدخلات قبل ما تحكم على الإجابة.",
+      "en": "Organise the input before judging the answer."
+    },
+    {
+      "start": 32.4,
+      "end": 34.4,
+      "ar": "هتلاقي رابط المستودع في الوصف.",
+      "en": "The repository link is in the description."
+    },
+    {
+      "start": 34.44,
+      "end": 38.8,
+      "ar": "أنا محمد البيراوي، وبجرّب التقنية عشان نخلي شغلك أبسط.",
+      "en": "I’m Mohammed Elberawi. I explore technology to make your work simpler."
+    }
+  ]
+}

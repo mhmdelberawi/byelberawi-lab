@@ -1,0 +1,35 @@
+[
+  {
+    "name": "microsoft/markitdown",
+    "url": "https://github.com/microsoft/markitdown",
+    "description": "Python tool for converting files and office documents to Markdown.",
+    "stars": 201281,
+    "forks": 15405,
+    "pushed_at": "2026-12-03T04:59:30Z",
+    "license": "MIT",
+    "checked_at": "2026-12-13T04:09:24.2850915Z",
+    "evidence": "Total stars and public metadata; not measured viral growth."
+  },
+  {
+    "name": "n8n-io/n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "stars": 213979,
+    "forks": 61832,
+    "pushed_at": "2026-12-13T03:42:49Z",
+    "license": "NOASSERTION",
+    "checked_at": "2026-12-13T04:09:24.7480840Z",
+    "evidence": "Total stars and public metadata; not measured viral growth."
+  },
+  {
+    "name": "microsoft/playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+    "stars": 102400,
+    "forks": 7168,
+    "pushed_at": "2026-12-12T03:39:01Z",
+    "license": "Apache-2.0",
+    "checked_at": "2026-12-13T04:09:25.2010565Z",
+    "evidence": "Total stars and public metadata; not measured viral growth."
+  }
+]

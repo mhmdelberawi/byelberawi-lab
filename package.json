@@ -1,0 +1,14 @@
+{
+  "name": "byelberawi-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Question-led Egyptian Arabic content, practical skills and honest portfolio demos by Mohammed Elberawi.",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=22.13.0" },
+  "license": "MIT"
+}

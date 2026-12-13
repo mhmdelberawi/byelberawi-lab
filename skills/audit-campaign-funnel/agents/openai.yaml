@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Campaign Funnel"
+  short_description: "Validate campaign stages and calculate funnel metrics"
+  default_prompt: "Use $audit-campaign-funnel to check this campaign cohort and calculate its conversion and cost metrics."

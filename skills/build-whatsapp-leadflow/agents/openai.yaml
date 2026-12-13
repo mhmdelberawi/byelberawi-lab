@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Whatsapp Leadflow"
+  short_description: "Save enquiries before preparing WhatsApp drafts"
+  default_prompt: "Use $build-whatsapp-leadflow to build a lead form that confirms persistent storage before preparing a WhatsApp draft."

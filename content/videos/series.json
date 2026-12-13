@@ -1,0 +1,44 @@
+[
+ {
+  "slug":"markitdown","repo":"microsoft/markitdown","license":"MIT","theme":"documents",
+  "title":"ليه الـAI مش فاهم ملفاتك؟",
+  "caption":"قبل ما تغيّر الموديل، راجع شكل المدخلات. MarkItDown مشروع لتحويل المستندات إلى Markdown. التحويل لا يضمن دقة كل تنسيق أو صحة إجابة الـAI. راجع ملفًا صغيرًا على الأصل. شرح بصري توضيحي؛ رابط المصدر: https://github.com/microsoft/markitdown #byelberawi #GitHub #Automation",
+  "english":["Why does AI sometimes struggle with your files?","Before switching models, check the format you send.","Microsoft has a project called MarkItDown.","It converts document types to Markdown: structured text with headings and tables that can prepare content for AI.","Conversion does not guarantee perfect formatting or a correct AI answer.","Try a small file. Compare the output with the original, especially numbers and tables.","Organise the input before judging the answer.","The repository link is in the description.","I’m Mohammed Elberawi. I explore technology to make your work simpler."],
+  "scenes":[
+   {"sentence":0,"kicker":"السؤال","title":["الـAI مش فاهم","ملفاتك؟"],"note":"نبدأ من شكل المدخلات.","diagram":["ملف","سؤال","إجابة"]},
+   {"sentence":1,"kicker":"قبل تغيير الأداة","title":["راجع الملف","اللي بتبعته."],"note":"المعلومة محتاجة تبقى مقروءة ومنظمة.","diagram":["مستند","تنظيم","نص واضح"]},
+   {"sentence":2,"kicker":"مستودع مفيد","title":["MarkItDown"],"note":"تحويل مستندات إلى Markdown.","diagram":["DOCX / PDF","تحويل","Markdown"]},
+   {"sentence":4,"kicker":"حدود الأداة","title":["التحويل محتاج","مراجعة."],"note":"دقة التنسيق والإجابة مش مضمونة.","diagram":["الأصل","مقارنة","الناتج"]},
+   {"sentence":5,"kicker":"جرّب خطوة صغيرة","title":["ابدأ بملف.","راجع الأرقام."],"note":"قارن العناوين والجداول على الأصل.","diagram":["ملف صغير","تحقق","قرار أوضح"]},
+   {"sentence":6,"kicker":"الخلاصة","title":["نظّم المدخلات.","وقيّم الإجابة."],"note":"رابط المستودع في الوصف.","diagram":["تجربة","مراجعة","تحسين"]}
+  ]
+ },
+ {
+  "slug":"playwright","repo":"microsoft/playwright","license":"Apache-2.0","theme":"testing",
+  "title":"الزرار ظاهر… بس شغال؟",
+  "caption":"شكل الموقع خطوة، واختبار رحلة العميل خطوة تانية. Playwright يساعدك تختبر خطوات في المتصفح. اتأكد كمان من الحفظ الفعلي، وجرّب البيانات الناقصة وفشل الاتصال. المشاهد شرح توضيحي وليست تسجيلًا للأداة. المصدر: https://github.com/microsoft/playwright #byelberawi #WebDevelopment #GitHub",
+  "english":["The button is visible on your website.","But are you sure it works?","A page’s appearance alone is not a test.","Microsoft’s Playwright lets you automate steps in a browser.","Open a service page, fill in a form, then check the expected result.","Test difficult cases too: missing details or a failed save.","A success message alone does not prove the enquiry was actually saved.","The test must verify the required outcome in the system.","Start with one important journey. Test it after changes.","The repository link is in the description.","I’m Mohammed Elberawi. I explore technology to make your work simpler."],
+  "scenes":[
+   {"sentence":0,"kicker":"السؤال","title":["الزرار ظاهر…","بس شغال؟"],"note":"خلّينا نختبر الرحلة للنهاية.","diagram":["فتح","طلب","نتيجة؟"]},
+   {"sentence":2,"kicker":"نفهم الفرق","title":["شكل الصفحة","جزء من الرحلة."],"note":"التجربة لازم تراجع اللي بيحصل بعدها.","diagram":["واجهة","ضغط","تحقق"]},
+   {"sentence":3,"kicker":"مستودع مفيد","title":["Playwright"],"note":"اختبار خطوات في المتصفح بشكل آلي.","diagram":["افتح","املأ","تحقق"]},
+   {"sentence":5,"kicker":"جرّب الحالة الصعبة","title":["ولو الحفظ","فشل؟"],"note":"بيانات ناقصة · اتصال فشل · طلب مكرر.","diagram":["إرسال","فشل","إعادة آمنة"]},
+   {"sentence":6,"kicker":"الدليل المهم","title":["رسالة نجاح","مش كفاية."],"note":"راجع الحفظ الفعلي في النظام.","diagram":["واجهة","حفظ","تحقق فعلي"]},
+   {"sentence":8,"kicker":"ابدأ من هنا","title":["اختبر رحلة","واحدة مهمة."],"note":"وبعد كل تعديل، اختبرها تاني.","diagram":["تعديل","اختبار","مراجعة"]}
+  ]
+ },
+ {
+  "slug":"n8n","repo":"n8n-io/n8n","license":"Fair-code / usage restrictions","theme":"workflow",
+  "title":"العميل ملأ الفورم… الطلب راح فين؟",
+  "caption":"الأتمتة تبدأ برحلة واضحة: طلب، تحقق، حفظ، متابعة. n8n يربط الخطوات، لكن محتاج مراقبة ومعالجة فشل ومنع تكرار. المشروع fair-code وله شروط استخدام؛ الاستضافة والخدمات المتصلة قد تكلف. المثال توضيحي وليس نتيجة عميل. المصدر: https://github.com/n8n-io/n8n راجع LICENSE.md قبل الاستخدام. #byelberawi #n8n #Automation",
+  "english":["A client filled in the form.","Where did the enquiry go?","If you still search through messages, let’s organise the journey.","n8n connects work steps: a new enquiry, data checks, storage, then a follow-up notification.","This is an illustration. Test the integrations and permissions in your system.","Automation does not mean switching it on and forgetting it.","Know when a step fails and how to retry without duplicating the enquiry.","Code on GitHub is not unrestricted use. Hosting and connected services may cost money.","Start with a test enquiry. Check the whole journey.","The project link is in the description.","I’m Mohammed Elberawi. I explore technology to make your work simpler."],
+  "scenes":[
+   {"sentence":0,"kicker":"السؤال","title":["العميل ملأ الفورم.","الطلب راح فين؟"],"note":"نرتّب الرحلة خطوة بخطوة.","diagram":["طلب جديد","فين؟","متابعة"]},
+   {"sentence":2,"kicker":"نبدأ من العملية","title":["الطلب محتاج","مكان واضح."],"note":"نعرف مين هيتابع، وإمتى.","diagram":["استقبال","تنظيم","متابعة"]},
+   {"sentence":3,"kicker":"مستودع مفيد","title":["n8n"],"note":"ربط خطوات الشغل في مسار واضح.","diagram":["تحقق","حفظ","تنبيه"]},
+   {"sentence":5,"kicker":"التشغيل محتاج متابعة","title":["لو خطوة فشلت،","هنعرف إزاي؟"],"note":"سجل أخطاء وإعادة محاولة بلا تكرار.","diagram":["مراقبة","تنبيه","إعادة آمنة"]},
+   {"sentence":7,"kicker":"قبل الاعتماد","title":["راجع الترخيص.","واحسب التشغيل."],"note":"شروط استخدام + استضافة + خدمات متصلة.","diagram":["ترخيص","تكلفة","اختبار"]},
+   {"sentence":8,"kicker":"ابدأ من هنا","title":["طلب تجريبي.","وراجع الرحلة."],"note":"رابط المشروع في الوصف.","diagram":["تجربة","تحقق","تحسين"]}
+  ]
+ }
+]
